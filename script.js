@@ -10,20 +10,6 @@ const choicesColumn = document.getElementById("choicesColumn");
 menuData.forEach((section, sectionIndex) => {
   addSectionBtn.onclick = function () {
 };
-
-addSectionBtn.onclick = function () {
-  const name = prompt("Menu Section");
-
-  if (name) {
-    menuData.push({
-      name: name,
-      items: []
-    });
-
-    showSections();
-  }
-};
-
   const card = document.createElement("div");
   card.className = "card";
   card.innerText = section.name;

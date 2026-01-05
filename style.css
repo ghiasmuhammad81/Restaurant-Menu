@@ -41,4 +41,8 @@ border-radius: 50px;
 .hidden {
   display: none;
 }
-.addbtn{color: #000;}
+#addSectionBtn{
+  margin-left: 10px;
+ background: peru;
+  margin-bottom: 10px;
+}
